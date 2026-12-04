@@ -133,7 +133,7 @@ else
         $ACME_SH \
             --issue -d ${FQDN} \
             --dns dns_cf \
-            -k ec-521 \
+            -k ec-384 \
             --key-file ${KEY_PATH} \
             --fullchain-file ${CERT_PATH} \
             --reloadcmd "systemctl reload nginx" \
